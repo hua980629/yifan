@@ -3,7 +3,5 @@ window.profile = {
   researchGate: "",
   github: "",
   scholar: "",
-  orcid: "",
-  contactForm: "",
-  office: ""
+  orcid: ""
 };

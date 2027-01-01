@@ -19,8 +19,6 @@ nav a:hover::after,nav .pages [aria-current]::after{transform:scaleX(1)}
 .menu,.follow{display:none}
 .layout {display:grid;grid-template-columns:20.9% minmax(0,1fr);align-items:start;padding-top:36px;padding-bottom:3.6rem;flex:1}
 aside{position:sticky;top:116px;max-width:205px;font-size:.75rem}
-.portrait {display:block;width:174px;max-width:95%;aspect-ratio:1;overflow:hidden;flex-shrink:0;height:auto;border-radius:50%;border:1px solid var(--line);padding:5px}
-.portrait img{display:block;width:100%;height:auto;transform:scale(1.33);transform-origin:center top}
 .name{font-size:1rem;font-weight:bold;margin:.5rem 0 .45rem}
 aside a,footer a{color:inherit;text-decoration:none}
 aside a:hover,footer a:hover{text-decoration:underline}
@@ -40,26 +38,15 @@ li{margin-bottom:.45rem}
 .intro a{color:inherit;text-decoration:none}
 .intro a:hover{text-decoration:underline;color:var(--link)}
 .invite{font-weight:700}
-.filters{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem .8rem;margin:0 0 2.8rem}
-select,button,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #c8ccce;border-radius:4px;padding:.22rem .36rem}
-select{margin-left:.38rem;min-width:4.1rem}
-button,select{cursor:pointer}
+button{font:inherit;color:inherit;background:white;border:1px solid #c8ccce;border-radius:4px;padding:.22rem .36rem}
+button{cursor:pointer}
 button:hover{background:#f5f7f8}
-.paper{margin:0 0 2.5rem;break-inside:avoid}
-.paper h2,.course h2{margin:0 0 .33rem}
-.paper p{margin:0}
 .project-list>li{margin-bottom:1rem}
 .project-list ul{margin:0}
 .project-list ul li{margin-bottom:0}
 figure{margin:1.3rem 0}
 figure img{max-width:100%;height:auto}
 figcaption, .subtle{font-size:.85em;color:#60676b}
-details{margin:1rem 0}
-summary{cursor:pointer;color:var(--link);width:fit-content}
-form{max-width:34rem;margin:1rem 0}
-form label{display:block;margin:.65rem 0}
-input,textarea{display:block;width:100%;padding:.4rem}
-textarea{resize:vertical}
 footer{padding:2rem 0 1.65rem;background:#f2f3f3;border-top:1px solid #bdc1c4;color:#656e73;font-size:.72rem}
 footer .links{font-size:.75rem;font-weight:700;text-transform:uppercase;display:flex;gap:1em;flex-wrap:wrap;margin-bottom:.9em;align-items:center}
 footer .ico{color:#c35a1b}
@@ -69,15 +56,13 @@ footer .ico{color:#c35a1b}
  nav{min-height:68px;gap:1.4em}.pages{gap:1.5em}
  .layout{display:block;padding-top:1.4em}
  aside{display:flex;position:relative;top:0;align-items:center;max-width:none;gap:.95rem;margin-bottom:1.8rem;font-size:.84rem}
- .portrait{width:82px;max-width:none;padding:3px}
  .name{margin:0 0 .2em}.bio{max-width:none;margin:0}
  .follow{display:block;margin-left:auto;font-weight:600;padding:.4em .7em}
  .js .details{display:none;position:absolute;right:0;top:100%;padding:.4em 1em;background:white;border:1px solid var(--line);box-shadow:0 3px 10px #0002;z-index:3}
  .js .details.open{display:block}
  .details li{padding:.38rem 0}
- .filters{margin-bottom:2rem}
 }
-@media(max-width:760px){
+@media(max-width:1000px){
  :root{--margin:16px}
  nav{min-height:60px;justify-content:space-between;flex-wrap:wrap;gap:0}
  .brand{margin:0;font-size:1.05rem}
@@ -86,14 +71,40 @@ footer .ico{color:#c35a1b}
  .pages{width:100%;flex-wrap:wrap;gap:.1em 1.2em;padding-bottom:.65em;font-size:.95rem}
  .js .pages{display:none}
  .js .pages.open{display:flex}
- .portrait{width:68px}
  aside{gap:.7rem}
  .bio{font-size:.79rem}
- .paper h2{font-size:1.15em}
- .paper{margin-bottom:2.1em}
  ul,ol{padding-left:1.4em}
- .filters{gap:.6rem .8rem}
  h1,.major{font-size:1.48em}
 }
-@media(max-width:380px){.portrait{width:59px}.follow{padding:.35em}.bio{font-size:.75rem}}
-@media print{header,footer,.filters,aside,form,summary,.skip{display:none}.layout{display:block}html{font-size:11pt}a{color:inherit;text-decoration:none}}
+@media(max-width:380px){.follow{padding:.35em}.bio{font-size:.75rem}}
+@media print{header,footer,aside,.skip{display:none}.layout{display:block}html{font-size:11pt}a{color:inherit;text-decoration:none}}
+
+
+/* Preserve the full rectangular travel photo at every screen width. */
+.profile-photo{display:block;width:174px;max-width:100%;height:auto}
+aside>a:first-child{display:block;flex:none}
+.pages a{white-space:nowrap}
+.references{padding-left:2.45em;max-width:54rem}
+.references li{padding-left:.3em;margin-bottom:1.15em;line-height:1.58;break-inside:avoid}
+.references li::marker{content:"[" counter(list-item) "]  ";color:#687277;font-variant-numeric:tabular-nums}
+.serial{white-space:nowrap;font-variant-numeric:tabular-nums}
+.awards li{margin-bottom:.85em}
+.contact-layout main{grid-column:2;padding-top:.1rem;font-size:1.2em}
+@media(min-width:1001px) and (max-width:1180px){
+ nav,.pages{gap:1.45rem}
+ .brand{margin-right:.5rem}
+}
+@media(max-width:1000px){
+ .profile-photo{width:82px}
+ .pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1em}
+ .js .pages.open{display:grid}
+ .pages a{white-space:normal;width:fit-content;align-self:start}
+ .js .details{top:100%}
+}
+@media(max-width:600px){
+ .pages{grid-template-columns:repeat(2,minmax(0,1fr));font-size:.9rem;column-gap:.45em}
+ .profile-photo{width:68px}
+ .references{padding-left:2em}
+ .references li{padding-left:0}
+}
+@media(max-width:380px){.profile-photo{width:59px}}

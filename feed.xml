@@ -1,12 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Yifan Hua — Publications</title><link>https://teai.fudan.edu.cn/</link><description>Research papers by Yifan Hua with external publication links</description>
-<item><title>Kirin: Efficient In-Storage Learned Compaction for LSM-Trees via System-Algorithm Co-Design</title><link>https://doi.org/10.14778/3819518.3819529</link><guid>https://doi.org/10.14778/3819518.3819529</guid><description>Proceedings of the VLDB Endowment (VLDB), 2026</description></item>
-<item><title>Prism: Reducing Arithmetic for High-Recall Approximate Nearest Neighbor Search on Processing-in-Memory</title><link>https://doi.org/10.1145/3770743.3804038</link><guid>https://doi.org/10.1145/3770743.3804038</guid><description>ACM/IEEE Design Automation Conference (DAC), 2026</description></item>
-<item><title>Accelerating Verifiable Queries over Blockchain Database System Using Processing-in-memory</title><link>https://doi.org/10.1145/3768318</link><guid>https://doi.org/10.1145/3768318</guid><description>ACM Transactions on Architecture and Code Optimization (TACO), 2025</description></item>
-<item><title>Phoenix: A Dynamically Reconfigurable Hybrid Memory System Combining Caching and Migration</title><link>https://ieeexplore.ieee.org/document/10666897</link><guid>https://ieeexplore.ieee.org/document/10666897</guid><description>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2025</description></item>
-<item><title>PimBeam: Efficient Regular Path Queries over Graph Database Using Processing-in-Memory</title><link>https://ieeexplore.ieee.org/document/10909580</link><guid>https://ieeexplore.ieee.org/document/10909580</guid><description>IEEE Transactions on Parallel and Distributed Systems (TPDS), 2025</description></item>
-<item><title>RADAR: A skew-resistant and hotness-aware ordered index design for processing-in-memory systems</title><link>https://ieeexplore.ieee.org/document/10591454</link><guid>https://ieeexplore.ieee.org/document/10591454</guid><description>IEEE Transactions on Parallel and Distributed Systems (TPDS), 2024</description></item>
-<item><title>Accelerating Regular Path Queries over Graph Database with Processing-in-Memory</title><link>https://doi.org/10.1145/3649329.3656235</link><guid>https://doi.org/10.1145/3649329.3656235</guid><description>ACM/IEEE Design Automation Conference (DAC), 2024</description></item>
-<item><title>Bumblebee: A MemCache design for die-stacked and off-chip heterogeneous memory systems</title><link>https://ieeexplore.ieee.org/document/10248000</link><guid>https://ieeexplore.ieee.org/document/10248000</guid><description>ACM/IEEE Design Automation Conference (DAC), 2023</description></item>
-<item><title>PMSort: An adaptive sorting engine for persistent memory</title><link>https://doi.org/10.1016/j.sysarc.2021.102279</link><guid>https://doi.org/10.1016/j.sysarc.2021.102279</guid><description>Journal of Systems Architecture (JSA), 2021</description></item>
-<item><title>Redesigning the sorting engine for persistent memory</title><link>https://doi.org/10.1007/978-3-030-73200-4_27</link><guid>https://doi.org/10.1007/978-3-030-73200-4_27</guid><description>International Conference on Database Systems for Advanced Applications (DASFAA), 2021</description></item></channel></rss>
+<rss version="2.0">
+  <channel>
+    <title>Yifan Hua — Publications</title>
+    <link>https://hua980629.github.io/yifan/publications/</link>
+    <description>Publications by Yifan Hua</description>
+    <item>
+      <title>Phoenix: A Dynamically Reconfigurable Hybrid Memory System Combining Caching and Migration</title>
+      <description>Yifan Hua, Shengan Zheng, Weihan Kong, Cong Zhou, Linpeng Huang. Phoenix: A Dynamically Reconfigurable Hybrid Memory System Combining Caching and Migration[J]. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2025, 44(3): 1126-1140. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Phoenix: A Dynamically Reconfigurable Hybrid Memory System Combining Caching and Migration</guid>
+    </item>
+    <item>
+      <title>Accelerating Verifiable Queries over Blockchain Database System Using Processing-in-memory</title>
+      <description>Yifan Hua, Shengan Zheng, Weihan Kong, Dongliang Xue, Ke Xi, Yuheng Wen, Linpeng Huang, Hong Mei. Accelerating Verifiable Queries over Blockchain Database System Using Processing-in-memory[J]. ACM Transactions on Architecture and Code Optimization (TACO), 2025, 22(2): 1-22. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Accelerating Verifiable Queries over Blockchain Database System Using Processing-in-memory</guid>
+    </item>
+    <item>
+      <title>RADAR: A skew-resistant and hotness-aware ordered index design for processing-in-memory systems</title>
+      <description>Yifan Hua, Shengan Zheng, Weihan Kong, Cong Zhou, Kaixin Huang, Ruoyan Ma, Linpeng Huang. RADAR: A skew-resistant and hotness-aware ordered index design for processing-in-memory systems[J]. IEEE Transactions on Parallel and Distributed Systems (TPDS), 2024, 35(9): 1598-1614. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:RADAR: A skew-resistant and hotness-aware ordered index design for processing-in-memory systems</guid>
+    </item>
+    <item>
+      <title>Bumblebee: A MemCache design for die-stacked and off-chip heterogeneous memory systems</title>
+      <description>Yifan Hua, Shengan Zheng, Ji Yin, Weidong Chen, Linpeng Huang. Bumblebee: A MemCache design for die-stacked and off-chip heterogeneous memory systems[C]. Proceedings of the 60th ACM/IEEE Design Automation Conference (DAC), 2023: 1-6. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Bumblebee: A MemCache design for die-stacked and off-chip heterogeneous memory systems</guid>
+    </item>
+    <item>
+      <title>PMSort: An adaptive sorting engine for persistent memory</title>
+      <description>Yifan Hua, Kaixin Huang, Shengan Zheng, Linpeng Huang. PMSort: An adaptive sorting engine for persistent memory[J]. Journal of Systems Architecture (JSA), 2021, 120: 102279. (CCF-B)</description>
+      <guid isPermaLink="false">yifan-hua:PMSort: An adaptive sorting engine for persistent memory</guid>
+    </item>
+    <item>
+      <title>Redesigning the sorting engine for persistent memory</title>
+      <description>Yifan Hua, Kaixin Huang, Shengan Zheng, Linpeng Huang. Redesigning the sorting engine for persistent memory[C]. International Conference on Database Systems for Advanced Applications (DASFAA), 2021: 393-412. (CCF-B)</description>
+      <guid isPermaLink="false">yifan-hua:Redesigning the sorting engine for persistent memory</guid>
+    </item>
+    <item>
+      <title>一种面向具身智能的泛在操作系统内核架构</title>
+      <description>花一帆，薛栋梁，郑圣安，黄林鹏，梅宏。一种面向具身智能的泛在操作系统内核架构[J]. 计算机学报，2026. (中文CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:一种面向具身智能的泛在操作系统内核架构</guid>
+    </item>
+    <item>
+      <title>Kirin: Efficient In-Storage Learned Compaction for LSM-Trees via System-Algorithm Co-Design</title>
+      <description>Guifeng Wang, Shengan Zheng, Penghao Sun, Jin Pu, Kaijiang Deng, Bowen Zhang, Weihan Kong, Cong Zhou, Yifan Hua, Linpeng Huang. Kirin: Efficient In-Storage Learned Compaction for LSM-Trees via System-Algorithm Co-Design[C]. International Conference on Very Large Databases (VLDB), 2026. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Kirin: Efficient In-Storage Learned Compaction for LSM-Trees via System-Algorithm Co-Design</guid>
+    </item>
+    <item>
+      <title>Prism: Reducing Arithmetic for High-Recall Approximate Nearest Neighbor Search on Processing-in-Memory</title>
+      <description>Weihan Kong, Shengan Zheng, Yingxue Zhou, Yifan Hua, Yuheng Wen, Cong Zhou, Guifeng Wang, Linpeng Huang. Prism: Reducing Arithmetic for High-Recall Approximate Nearest Neighbor Search on Processing-in-Memory[C]. Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC), 2026: 1-7. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Prism: Reducing Arithmetic for High-Recall Approximate Nearest Neighbor Search on Processing-in-Memory</guid>
+    </item>
+    <item>
+      <title>PimBeam: Efficient Regular Path Queries over Graph Database Using Processing-in-Memory</title>
+      <description>Weihan Kong, Shengan Zheng, Yifan Hua, Ruoyan Ma, Yuheng Wen, Guifeng Wang, Linpeng Huang. PimBeam: Efficient Regular Path Queries over Graph Database Using Processing-in-Memory[J]. IEEE Transactions on Parallel and Distributed Systems (TPDS), 2025, 36(5): 1042-1057. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:PimBeam: Efficient Regular Path Queries over Graph Database Using Processing-in-Memory</guid>
+    </item>
+    <item>
+      <title>Accelerating Regular Path Queries over Graph Database with Processing-in-Memory</title>
+      <description>Ruoyan Ma, Shengan Zheng, Guifeng Wang, Jin Pu, Yifan Hua, Wentao Wang, Linpeng Huang. Accelerating Regular Path Queries over Graph Database with Processing-in-Memory[C]. Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024: 1-6. (CCF-A)</description>
+      <guid isPermaLink="false">yifan-hua:Accelerating Regular Path Queries over Graph Database with Processing-in-Memory</guid>
+    </item>
+  </channel>
+</rss>
